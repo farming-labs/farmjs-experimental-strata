@@ -18,8 +18,8 @@ Open [http://localhost:3000](http://localhost:3000).
 The opt-in lives in `farm.config.ts`:
 
 ```ts
+serverComponents: true,
 experimental: {
-  serverComponents: true,
   optimizedBoundary: true,
 }
 ```

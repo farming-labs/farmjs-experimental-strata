@@ -1,8 +1,8 @@
 import { defineConfig } from "@farm.js/core";
 
 export default defineConfig({
+  serverComponents: true,
   experimental: {
-    serverComponents: true,
     optimizedBoundary: true,
   },
   deploy: {
